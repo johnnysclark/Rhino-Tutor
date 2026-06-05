@@ -2,6 +2,8 @@
 
 A web-based teaching assistant for architecture students learning Rhino3D and Grasshopper. Built on Claude, deployable on Vercel, shareable via a single URL gated by a class password.
 
+> **Don't want to pay per-token API costs?** See [`docs/CLAUDE_AI_PROJECT.md`](docs/CLAUDE_AI_PROJECT.md) for a no-code path where each student sets up their own Claude.ai Project using the same prompt, with usage hitting their own free/Pro quota instead of yours.
+
 ## What it does
 
 - Streams answers from Claude using a teaching-focused system prompt
